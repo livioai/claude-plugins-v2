@@ -9,7 +9,7 @@
     "url": "https://megascenes.com"
   },
   "homepage": "https://megascenes.com/connectors#claude",
-  "repository": "https://github.com/megascenes-app/claude-plugins",
+  "repository": "https://github.com/livioai/claude-plugins-v2",
   "license": "MIT",
   "keywords": [
     "megaclips library",
