@@ -1,4 +1,4 @@
-# Photo Collage Builder by MegaScenes
+# Photo Collage Builder
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

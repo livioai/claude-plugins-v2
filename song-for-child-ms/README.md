@@ -1,4 +1,4 @@
-# Song for Your Child by MegaScenes
+# Song for Your Child
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

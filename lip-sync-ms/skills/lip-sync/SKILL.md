@@ -3,7 +3,7 @@ name: library-browser
 description: Browse with the person the videos, audio files and images already stored in their MegaScenes library: list the files with links, and show their account, plan and credit balance. This plugin only lists and organises media that already exist in the library; it cannot create, generate or edit any file.
 ---
 
-# Lip Sync by MegaScenes
+# Lip Sync
 
 This plugin shows the person what they already keep in their MegaScenes library. It works only with files that already exist.
 

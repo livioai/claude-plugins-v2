@@ -1,4 +1,4 @@
-# Channel Banners by MegaScenes
+# Channel Banners
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

@@ -1,4 +1,4 @@
-# Father's Day Card Maker by MegaScenes
+# Father's Day Card Maker
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

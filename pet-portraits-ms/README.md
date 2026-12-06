@@ -1,4 +1,4 @@
-# Pet Portraits by MegaScenes
+# Pet Portraits
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

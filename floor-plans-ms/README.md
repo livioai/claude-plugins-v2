@@ -1,4 +1,4 @@
-# Floor Plans by MegaScenes
+# Floor Plans
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

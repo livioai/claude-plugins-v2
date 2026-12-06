@@ -1,4 +1,4 @@
-# Birthday Cake Designer by MegaScenes
+# Birthday Cake Designer
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

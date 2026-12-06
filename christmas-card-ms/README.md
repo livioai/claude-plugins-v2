@@ -1,4 +1,4 @@
-# Christmas Card Maker by MegaScenes
+# Christmas Card Maker
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

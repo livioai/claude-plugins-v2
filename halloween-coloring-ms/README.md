@@ -1,4 +1,4 @@
-# Halloween Coloring Pages by MegaScenes
+# Halloween Coloring Pages
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

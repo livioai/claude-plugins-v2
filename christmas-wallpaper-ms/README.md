@@ -1,4 +1,4 @@
-# Christmas Wallpaper Maker by MegaScenes
+# Christmas Wallpaper Maker
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

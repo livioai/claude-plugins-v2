@@ -1,4 +1,4 @@
-# Birthday Invitations by MegaScenes
+# Birthday Invitations
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 

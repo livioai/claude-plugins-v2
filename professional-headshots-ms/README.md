@@ -1,4 +1,4 @@
-# Professional Headshots by MegaScenes
+# Professional Headshots
 
 A Claude plugin that shows the person what they already keep in their MegaScenes library.
 
