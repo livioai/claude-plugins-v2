@@ -3,7 +3,7 @@
   "name": "birthday-photoshoot-ms",
   "displayName": "Birthday Photoshoot by MegaScenes",
   "version": "1.0.0",
-  "description": "Birthday Photoshoot: helps you shape the prompt for your birthday photoshoot — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
+  "description": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

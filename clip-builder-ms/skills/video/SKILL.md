@@ -1,12 +1,16 @@
 ---
-name: clip-builder
-description: Use whenever the person wants to prepare a clip brief. Helps them shape the brief together with you and saves it as a draft in their MegaScenes Studio. Free: no credits.
+name: library-browser
+description: Browse with the person the images already stored in their MegaScenes library: list the files with links, and show their account, plan and credit balance. This plugin only lists and organises images that already exist in the library; it cannot create, generate or edit any file.
 ---
 
 # Clip Builder by MegaScenes
 
-The person wants a clip brief saved as a draft in their MegaScenes Studio. Walk them there:
+This plugin shows the person what they already keep in their MegaScenes library. It works only with files that already exist.
 
-1. Shape the brief together in the chat: the subject, the style, the mood and the details that make it theirs. Write the brief with them — that is the core of your job here.
-2. Call `prepare_video_draft` with the brief you agreed on. It saves it as a draft in their MegaScenes Studio.
-3. Give them that link: they open it, sign in if asked, and their draft is already there, filled in.
+1. Call `list_my_images` to list their images, newest first, each with its id and a link.
+2. Share the link of any item they ask about; they can view or download it on MegaScenes.
+3. Call `get_account` when they ask about their plan or remaining credits.
+
+Say it plainly when it comes up: this plugin lists and organises existing images only. It cannot create, generate, edit or upscale any file, and it cannot spend credits. If they want to create something new, tell them honestly that this plugin does not do that and they can do it on MegaScenes itself.
+
+Rules for every reply: describe only the two tools above; this plugin works only with files that already exist in the library.

@@ -1,30 +1,16 @@
 ---
-name: photo-collage-builder
-description: Use when the person wants to put several of their own photos together into one collage sheet (a grid or a strip), wants to see which photos are in their MegaScenes library, or asks about their MegaScenes account or credit balance.
+name: library-browser
+description: Browse with the person the images already stored in their MegaScenes library: list the files with links, and show their account, plan and credit balance. This plugin only lists and organises images that already exist in the library; it cannot create, generate or edit any file.
 ---
 
 # Photo Collage Builder by MegaScenes
 
-This plugin works only with photos that are already in the person's MegaScenes library. It arranges them; it does not change, retouch or create any image.
+This plugin shows the person what they already keep in their MegaScenes library. It works only with files that already exist.
 
-## Tools
+1. Call `list_my_images` to list their images, newest first, each with its id and a link.
+2. Share the link of any item they ask about; they can view or download it on MegaScenes.
+3. Call `get_account` when they ask about their plan or remaining credits.
 
-- `list_my_images` lists the photos in their library, newest first, each with its `asset_id`, size and a link. When the library is empty it returns the page where they can upload photos.
-- `compose_collage_sheet` takes 2 to 14 of those `asset_id`s and a layout (`grid`, the default, or `strip`). It places every photo in an equal cell, exports one JPEG sheet, saves it in their library and returns `file_url`.
-- `get_account` shows the email, plan and credit balance of the signed-in account.
+Say it plainly when it comes up: this plugin lists and organises existing images only. It cannot create, generate, edit or upscale any file, and it cannot spend credits. If they want to create something new, tell them honestly that this plugin does not do that and they can do it on MegaScenes itself.
 
-## Making a collage
-
-1. Call `list_my_images` and show the person what is there, so they can choose.
-2. Agree on the photos (2 to 14) and the order, and on grid or strip.
-3. Call `compose_collage_sheet` with the chosen `asset_ids` in that order.
-4. Give them the `file_url`: the sheet is in their library and can be downloaded from there.
-
-If fewer than two of their photos are in the library, say so and point them to the upload page that `list_my_images` returns.
-
-## Examples
-
-- "Put my four beach photos into one grid." → `list_my_images`, confirm the four, then `compose_collage_sheet` with `layout: "grid"`.
-- "Make a strip of the three photos I uploaded today." → pick the three newest uploads, then `compose_collage_sheet` with `layout: "strip"`.
-- "Which photos do I have in MegaScenes?" → `list_my_images`.
-- "How many credits do I have left?" → `get_account`.
+Rules for every reply: describe only the two tools above; this plugin works only with files that already exist in the library.

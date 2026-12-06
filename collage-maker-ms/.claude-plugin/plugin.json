@@ -3,7 +3,7 @@
   "name": "collage-maker-ms",
   "displayName": "Collage Maker by MegaScenes",
   "version": "1.0.0",
-  "description": "Collage Maker: helps you pick 2 to 14 photos from your library and exports them as one finished collage sheet — grid or strip — saved in your MegaScenes account.",
+  "description": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

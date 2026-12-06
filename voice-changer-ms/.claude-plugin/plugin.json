@@ -3,7 +3,7 @@
   "name": "voice-changer-ms",
   "displayName": "Voice Changer by MegaScenes",
   "version": "1.0.0",
-  "description": "Voice Changer: helps you shape the prompt for your voice changer — subject, style and details — then hands back the ready-to-run version for your MegaScenes account.",
+  "description": "Browse the videos, audio files and images already stored in your MegaScenes library and check your account and credits. Lists and organises existing media only; it cannot create, generate or edit files.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

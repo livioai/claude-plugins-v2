@@ -3,7 +3,7 @@
   "name": "photo-collage-builder-ms",
   "displayName": "Photo Collage Builder by MegaScenes",
   "version": "1.0.0",
-  "description": "Photo Collage Builder: lays out 2 to 14 photos already in your MegaScenes library as one collage sheet, in a grid or a single strip, and saves the finished JPEG back to your library with a download link. It can also list your library photos and show your account and credit balance.",
+  "description": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

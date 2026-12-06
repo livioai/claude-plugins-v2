@@ -3,7 +3,7 @@
   "name": "family-portraits-ms",
   "displayName": "Family Portraits by MegaScenes",
   "version": "1.0.0",
-  "description": "Family Portraits: helps you shape the prompt for your family portraits — subject, style and details — checks the price for free, and opens the MegaScenes Studio where you create it with your credits.",
+  "description": "Browse the images already stored in your MegaScenes library and check your account and credits. Lists and organises existing images only; it cannot create, generate or edit files.",
   "author": {
     "name": "MegaScenes",
     "url": "https://megascenes.com"

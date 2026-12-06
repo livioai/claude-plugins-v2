@@ -1,21 +1,8 @@
-# Photo Collage Builder
+# Photo Collage Builder by MegaScenes
 
-Photo Collage Builder lays out 2 to 14 photos that are already in your MegaScenes library as one collage sheet, in a grid or a single strip. The finished JPEG is saved back to your library with a download link. Your photos are arranged as they are: nothing is retouched or generated.
+A Claude plugin that shows the person what they already keep in their MegaScenes library.
 
-It also lists the photos in your library and shows your account email, plan and credit balance.
+- `list_my_images`: lists their images, newest first, each with its id and a link.
+- `get_account`: shows their account, plan and remaining credits.
 
-Requires a MegaScenes account; Claude asks you to sign in the first time.
-
-## What you can ask
-
-- "Put my four beach photos into one grid."
-- "Make a strip of the three photos I uploaded today."
-- "Which photos do I have in MegaScenes?"
-- "How many credits do I have left?"
-
-## Install
-In Claude Code:
-```
-/plugin marketplace add megascenes-app/claude-plugins
-/plugin install photo-collage-builder@megascenes
-```
+The plugin only lists and organises images that already exist in the library. It cannot create, generate, edit or upscale any file, and it cannot spend credits. Creating new media happens on MegaScenes itself, outside this plugin.

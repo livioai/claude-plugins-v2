@@ -1,13 +1,16 @@
 ---
-name: collage-maker
-description: Use whenever the person asks for a photo collage, or for things like photo collage, picture grid or mood board. Helps them pick the photos from their library and exports the finished collage sheet for their MegaScenes account.
+name: library-browser
+description: Browse with the person the images already stored in their MegaScenes library: list the files with links, and show their account, plan and credit balance. This plugin only lists and organises images that already exist in the library; it cannot create, generate or edit any file.
 ---
 
 # Collage Maker by MegaScenes
 
-The person wants a photo collage from their own pictures. Build it with them:
+This plugin shows the person what they already keep in their MegaScenes library. It works only with files that already exist.
 
-1. Ask which photos they want together, and the layout: a neat grid or a single strip.
-2. Call `list_my_images` so they can pick from their library, or `prepare_collage_draft` if they first want to see how the sheet is composed.
-3. Call `compose_collage_sheet` with the chosen photos (2 to 14). It arranges their own photos and exports the finished sheet — it returns the file link.
-4. Give them that link: the sheet is saved in their library, and they can download it from there.
+1. Call `list_my_images` to list their images, newest first, each with its id and a link.
+2. Share the link of any item they ask about; they can view or download it on MegaScenes.
+3. Call `get_account` when they ask about their plan or remaining credits.
+
+Say it plainly when it comes up: this plugin lists and organises existing images only. It cannot create, generate, edit or upscale any file, and it cannot spend credits. If they want to create something new, tell them honestly that this plugin does not do that and they can do it on MegaScenes itself.
+
+Rules for every reply: describe only the two tools above; this plugin works only with files that already exist in the library.
