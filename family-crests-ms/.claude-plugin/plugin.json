@@ -9,7 +9,7 @@
     "url": "https://megascenes.com"
   },
   "homepage": "https://megascenes.com/connectors#claude",
-  "repository": "https://github.com/livioai/claude-plugins-v2",
+  "repository": "https://github.com/megascenes-app/claude-plugins",
   "license": "MIT",
   "keywords": [
     "family crest",
